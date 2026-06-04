@@ -1,0 +1,54 @@
+Create a clean Chinese technical figure for a patent disclosure. The figure should be visually clear and not decorative. It should explain online CAD retrieval and manufacturing semantic reranking using examples and small diagrams, not long text boxes.
+
+Critical language constraint:
+- All visible labels must be Chinese, except necessary terms: CAD, STEP, token, Top-K.
+- Do not use English labels such as Query, Score, Vector, Semantic, Retrieval, etc.
+
+Figure title:
+图2 在线检索与制造语义重排序示意图
+
+Main story:
+Show a user query entering the retrieval system, vector recall from the index library, query-conditioned manufacturing semantic attention, local manufacturing subgraph matching, comprehensive scoring, and final CAD results.
+
+Layout:
+Use a wide 16:9 canvas with a left-to-right flow. Use icons, sketches, small semantic graphs, score bars, and result cards. Avoid long paragraphs.
+
+Left area: query examples
+- Show a short text query in Chinese: “带长槽和四个安装孔的板件”.
+- Show a simple sketch of a rectangular plate with four holes and one long slot.
+- Show a small CAD file icon labeled CAD.
+- Label the area: 查询示例.
+
+Next area: query encoding
+- Show a rounded vector strip labeled 查询嵌入向量.
+- Show token chips: 槽, 孔, 板, 接口.
+- Show a small query manufacturing semantic graph labeled 查询制造语义图.
+
+Center area: index and candidate recall
+- Show a database cylinder labeled 索引库.
+- Short labels: 向量索引, 语义图索引, 局部子图.
+- Arrow to a compact Top-K candidate card labeled Top-K候选, with 候选A, 候选B, 候选C.
+
+Right-middle area: query-conditioned attention
+- Show a candidate semantic graph with nodes 孔, 槽, 基, 接, 面.
+- Make 孔 and 槽 visually emphasized because the example query mentions long slot and mounting holes.
+- Label: 查询条件化注意力.
+- Add a short annotation: 提高孔、槽权重.
+
+Lower-right area: local subgraph matching
+- Show a query subgraph with two 孔 nodes and one 基 node.
+- Show a candidate local subgraph with similar nodes.
+- Connect them with arrows and a small label: 子图匹配.
+- Do not use a large text block.
+
+Far-right area: comprehensive score and results
+- Show a score panel with four horizontal bars labeled 向量, 语义, 子图, 尺寸.
+- Then show a result list card labeled 检索结果 with three small CAD thumbnails and short labels:
+  候选1 STEP路径 命中特征
+  候选2 STEP路径 命中特征
+  候选3 STEP路径 命中特征
+
+Style:
+- White background, thin dark gray lines, very light pastel fills.
+- Clean arrows, compact spacing, no gradients, no glossy effects, no photorealistic images, no decorative icons.
+- The figure should look suitable for a Chinese patent document, while still being more visual than a plain flowchart.

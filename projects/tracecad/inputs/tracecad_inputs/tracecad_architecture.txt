@@ -1,0 +1,45 @@
+﻿Create a publication-quality architecture figure for TraceCAD, a trace-centered framework for executable CAD agents.
+
+Goal: make the figure richer than a simple row of boxes, but not text-heavy. Use a clean three-layer architecture with concise labels only. Do not use bullet lists inside nodes.
+
+Use three horizontal bands:
+1. Requirement / Program
+2. Trace Evidence
+3. Local Repair / Memory
+
+Nodes and labels:
+Top band:
+- User Requirement
+- CAD Code Generator
+- Python CAD Program
+
+Middle band:
+- Instrumented Execution
+- Step Trace
+- Feature Coverage
+- Execution / Visual Evidence
+- Diagnosis
+
+Bottom band:
+- Repair Region
+- Candidate Generator
+- Candidate Evaluator
+- Promotion
+- Trajectory Store
+- Repair Skill Store
+
+Connections:
+- Main path: User Requirement -> CAD Code Generator -> Python CAD Program -> Instrumented Execution -> Diagnosis -> Repair Region -> Candidate Generator -> Candidate Evaluator -> Promotion.
+- Instrumented Execution writes Step Trace and updates Feature Coverage.
+- Step Trace, Feature Coverage, and Evidence feed Diagnosis.
+- Candidate Evaluator re-executes candidates through Instrumented Execution using a curved feedback arrow labeled re-execute candidate.
+- Promotion writes Trajectory Store and updates Repair Skill Store.
+- Repair Skill Store feeds Diagnosis and Candidate Generator.
+
+Design constraints:
+- No bullet lists, no long sentences inside boxes, no repeated words such as "LLM LLM".
+- Use 12 nodes or fewer if possible, with short readable labels.
+- Use persistent-memory blocks as cylinders or database icons: Step Trace, Feature Coverage, Trajectory Store, Repair Skill Store.
+- Use muted flat colors and thin strokes; no gradients, no shadows, no glossy AI-art effects.
+- The figure should look like a careful manually designed systems diagram in a research paper.
+- The central visual message: persistent traces localize repair; bounded candidates are evaluated; successful repairs update reusable skills.

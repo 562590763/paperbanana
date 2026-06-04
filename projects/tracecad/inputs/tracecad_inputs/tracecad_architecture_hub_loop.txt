@@ -1,0 +1,36 @@
+﻿Create a compact colorful academic architecture figure for TraceCAD using a central-spine plus side-panels layout. Do NOT use a three-row left-to-right pipeline. Do NOT make a long purely vertical chain. The figure must fit a wide 16:9 paper figure.
+
+Core design idea:
+- Put Diagnosis near the center of the canvas.
+- Put Repair Region directly below Diagnosis, so the arrow Diagnosis -> Repair Region is short and unambiguous.
+- Put trace/evidence nodes on the left side feeding into Diagnosis.
+- Put reusable memory nodes on the right side feeding into Diagnosis and Candidate Generator.
+- Put the repair loop along the bottom in a compact row.
+
+Suggested layout:
+Top center: User Requirement -> CAD Code Generator -> Python CAD Program -> Instrumented Execution. This top path should be compact, not stretched across the entire width.
+Center: Diagnosis as the central hub.
+Left side of Diagnosis: Step Trace, Feature Coverage, Execution / Visual Evidence. These three nodes are grouped as Evidence / Persistent Traces and feed into Diagnosis.
+Directly below Diagnosis: Repair Region.
+Bottom row from left to right: Repair Region -> Candidate Generator -> Candidate Evaluator -> Promotion.
+Right side: Repair Skill Store near Candidate Generator/Diagnosis, and Trajectory Store near Promotion.
+Feedback loop: Candidate Evaluator -> Instrumented Execution labeled re-execute candidate, using a curved arrow that does not cross node labels.
+Promotion writes to Trajectory Store and updates Repair Skill Store.
+Repair Skill Store feeds Diagnosis and Candidate Generator with thin dashed arrows labeled retrieved skills / prior skills.
+
+Required labels:
+User Requirement, CAD Code Generator, Python CAD Program, Instrumented Execution, Step Trace, Feature Coverage, Execution / Visual Evidence, Diagnosis, Repair Region, Candidate Generator, Candidate Evaluator, Promotion, Trajectory Store, Repair Skill Store.
+
+Strict semantic constraints:
+- Instrumented Execution must NOT point directly to Repair Region.
+- Diagnosis must point directly to Repair Region.
+- The main repair path must be Repair Region -> Candidate Generator -> Candidate Evaluator -> Promotion.
+- Step Trace, Feature Coverage, and Execution / Visual Evidence feed Diagnosis.
+- Repair Skill Store feeds Diagnosis and Candidate Generator.
+- Candidate Evaluator re-executes through Instrumented Execution.
+
+Style:
+- Colorful but restrained, suitable as an academic methods figure and later manual vectorization reference.
+- Light pastel grouping panels are allowed: Evidence group on the left, Central Repair Flow in the middle, Memory group on the right.
+- Use white nodes, thin gray arrows, small icons, readable labels, and compact spacing.
+- Avoid huge blank regions, decorative gradients, glossy effects, poster-like style, and garbled text.

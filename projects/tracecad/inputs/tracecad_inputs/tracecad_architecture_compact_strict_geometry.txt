@@ -1,0 +1,39 @@
+﻿Create a compact colorful academic architecture figure for TraceCAD. The goal is to reduce empty space while keeping the diagram readable and suitable as a reference for later manual vectorization.
+
+Use three horizontal bands with light colored backgrounds:
+1. Requirement / Program
+2. Trace Evidence
+3. Local Repair / Memory
+
+Use the full 16:9 canvas. Avoid large blank areas in the top-right and left-middle.
+
+STRICT GEOMETRY CONSTRAINTS:
+- Diagnosis and Repair Region must be vertically aligned in the same column.
+- Repair Region must be directly below Diagnosis.
+- The arrow from Diagnosis must point straight down into Repair Region.
+- There must be no arrow from Diagnosis directly to Promotion, Trajectory Store, or Repair Skill Store.
+- There must be no solid arrow from Instrumented Execution to Repair Region.
+- The bottom main path must be: Repair Region -> Candidate Generator -> Candidate Evaluator -> Promotion.
+
+Suggested layout:
+Top band: User Requirement -> CAD Code Generator -> Python CAD Program -> Generated CAD Program, evenly spread across the full width.
+Middle band: Instrumented Execution on the left-middle; Step Trace, Feature Coverage, and Execution / Visual Evidence in the center as a compact evidence cluster; Diagnosis on the right-middle.
+Bottom band: Repair Region directly below Diagnosis; Candidate Generator to its right; Candidate Evaluator to the right of Candidate Generator; Promotion to the right of Candidate Evaluator; Trajectory Store and Repair Skill Store stacked close to Promotion.
+
+Connections:
+- Python CAD Program -> Instrumented Execution.
+- Instrumented Execution writes Step Trace and updates Feature Coverage.
+- Instrumented Execution creates Execution / Visual Evidence.
+- Step Trace, Feature Coverage, and Execution / Visual Evidence feed Diagnosis.
+- Diagnosis -> Repair Region -> Candidate Generator -> Candidate Evaluator -> Promotion.
+- Candidate Evaluator -> Instrumented Execution as one curved feedback arrow labeled re-execute candidate.
+- Promotion -> Trajectory Store labeled write.
+- Promotion -> Repair Skill Store labeled update.
+- Repair Skill Store -> Diagnosis and Repair Skill Store -> Candidate Generator as thin dashed secondary arrows.
+
+Style:
+- Colorful but restrained, like a polished academic method figure, not a poster.
+- Light pastel bands, white nodes, thin gray arrows, small icons.
+- Keep node labels short and readable.
+- No garbled text such as LLM** or duplicated labels.
+- Compact spacing, no huge empty zones.

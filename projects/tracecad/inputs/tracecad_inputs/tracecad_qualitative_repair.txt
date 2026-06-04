@@ -1,0 +1,10 @@
+﻿Create a restrained publication-quality qualitative example figure for TraceCAD local repair.
+
+Use a clean four-panel layout in one row, with simple CAD-like schematic thumbnails and minimal text. Avoid photorealistic rendering, decorative gradients, glossy AI-art style, and visual clutter.
+
+Panel A: Request: mounting or fidget-spinner-like CAD part with rounded lobes and holes.
+Panel B: Initial failure: edge_fillet step fails because the fillet radius is too large.
+Panel C: Trace-guided diagnosis: edge_fillet is highlighted as the suspected step; base body and holes are marked preserved.
+Panel D: Local repair: smaller fillet radius or narrower selector; execution succeeds while holes are preserved.
+
+The main visual message should be locality and preservation: one faulty step is edited while unrelated satisfied features remain unchanged. Use muted colors, thin arrows, and concise labels only.

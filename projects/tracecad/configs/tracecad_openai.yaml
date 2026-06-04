@@ -1,0 +1,15 @@
+﻿vlm:
+  provider: openai
+  model: gpt-5.2
+image:
+  provider: openai_imagen
+  model: gpt-image-1.5
+  quality: high
+pipeline:
+  refinement_iterations: 3
+  output_resolution: 2k
+  venue: ieee
+output:
+  dir: outputs/tracecad
+  format: png
+  save_prompts: true

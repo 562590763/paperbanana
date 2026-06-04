@@ -1,0 +1,16 @@
+﻿Create a restrained publication-quality process diagram for the TraceCAD repair skill lifecycle.
+
+Use a clean academic vector-diagram style suitable for a two-column systems paper. Avoid decorative gradients, glossy shapes, photorealistic elements, and excessive colors. The diagram should remain legible if printed small or in grayscale.
+
+Show a simple clockwise lifecycle:
+1. Failure trajectory recorded
+2. Structured diagnosis
+3. Candidate evaluation
+4. Promoted local patch
+5. Skill induction
+6. Future skill retrieval
+7. Reuse statistics update
+
+Add a compact inset box titled Repair Skill containing six fields: signature, diagnosis, policy, patch template, evidence, reuse statistics.
+
+Use only thin arrows, simple boxes, muted accent colors, and short labels. Distinguish successful reuse and failed reuse with two small arrows, not with large decorative graphics.

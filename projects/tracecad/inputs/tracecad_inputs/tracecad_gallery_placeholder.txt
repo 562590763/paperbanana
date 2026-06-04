@@ -1,0 +1,7 @@
+﻿Create a restrained placeholder gallery figure for a CAD paper.
+
+Show a clean grid of diverse TraceCAD-generated CAD model placeholders: plates with holes, brackets, gears, clamps, hinges, flanges, knobs, housings, frames, adapters, and rounded mechanical parts.
+
+The figure should look like a sober paper figure, not an AI poster. Use simple shaded CAD thumbnails on a light background, muted colors, consistent camera angles, enough spacing, and no decorative effects. Include a small unobtrusive label "placeholder gallery" in one corner so it is not mistaken for final experimental evidence.
+
+Keep the layout readable and orderly. Avoid crowded compositions, dramatic lighting, glossy surfaces, and excessive color saturation.

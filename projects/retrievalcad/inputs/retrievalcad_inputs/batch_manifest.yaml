@@ -1,0 +1,7 @@
+items:
+  - id: retrievalcad_fig1_system_framework
+    input: fig1_system_framework_method.txt
+    caption: "CAD检索系统总体框架图，展示STEP模型输入、制造语义图构建、编码器训练、索引召回、制造语义重排序和结果输出之间的关系。"
+  - id: retrievalcad_fig2_semantic_graph_training
+    input: fig2_semantic_graph_training_method.txt
+    caption: "制造语义图与训练目标示意图，展示制造特征节点、关系边、查询条件化注意力、困难负样本、多标签弱监督、局部制造子图匹配和图token掩码重构。"

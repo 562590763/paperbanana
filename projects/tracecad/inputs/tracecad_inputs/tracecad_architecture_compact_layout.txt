@@ -1,0 +1,36 @@
+﻿Create a compact publication-quality architecture figure for TraceCAD. Keep the style close to a clean AI-assisted academic systems diagram, but avoid large empty regions.
+
+Critical layout constraint: use the whole canvas efficiently. Do not leave a large blank area in the top-right or left-middle. Compress whitespace while keeping labels readable.
+
+Use a wide 16:9 canvas with three horizontal bands, but the bands should be compact and mostly filled:
+1. Requirement / Program
+2. Trace Evidence
+3. Local Repair / Memory
+
+Top band layout:
+- Spread the three nodes across the band instead of clustering them on the left.
+- User Requirement at left, CAD Code Generator in the center-left, Python CAD Program in the center-right or right.
+- Use the remaining top-right space for a small output artifact card labeled Generated CAD Program or cad_step scopes if needed, but do not add visual clutter.
+
+Middle band layout:
+- Fill the left-middle area with Instrumented Execution.
+- Place Step Trace and Feature Coverage close to Instrumented Execution, not far away.
+- Place Execution / Visual Evidence as a rounded evidence card, not a database cylinder.
+- Place Diagnosis to the right, with Step Trace, Feature Coverage, and Execution / Visual Evidence feeding into it.
+- Avoid a huge blank block on the left side.
+
+Bottom band layout:
+- Diagnosis should clearly flow down to Repair Region, then Repair Region -> Candidate Generator -> Candidate Evaluator -> Promotion.
+- Place Trajectory Store and Repair Skill Store close to Promotion at the right side, not floating far away.
+- Repair Skill Store feeds back to Diagnosis and Candidate Generator with thin secondary arrows.
+- Candidate Evaluator loops back to Instrumented Execution with a muted curved arrow labeled re-execute candidate.
+
+Required labels:
+User Requirement, CAD Code Generator, Python CAD Program, Instrumented Execution, Step Trace, Feature Coverage, Execution / Visual Evidence, Diagnosis, Repair Region, Candidate Generator, Candidate Evaluator, Promotion, Trajectory Store, Repair Skill Store.
+
+Style:
+- Keep the colorful but restrained look of a polished academic method figure.
+- Very light pastel band backgrounds are acceptable, but no strong gradients, no glossy poster style, no photorealistic objects.
+- Use thin clean arrows, compact spacing, and short labels.
+- Icons are allowed but should be small and secondary.
+- The main visual story should be clear: persistent trace evidence localizes repair; bounded candidates are evaluated; successful repairs update reusable skills.

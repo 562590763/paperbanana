@@ -1,0 +1,54 @@
+Create a clean Chinese technical figure for a patent disclosure. The figure should look like a restrained academic systems diagram, not a poster, not a decorative infographic, and not a dense box-and-arrow wall.
+
+Critical language constraint:
+- All visible labels must be Chinese, except necessary terms: CAD, STEP, token, Transformer, hard negative, margin, Top-K.
+- Do not use English labels such as Offline, Encoder, Query, Feature, Semantic, Score, etc.
+
+Figure title:
+图1 离线训练建库示意图
+
+Main story:
+Show how STEP CAD models are converted into manufacturing semantic graphs, encoded by a multi-branch neural network, trained with several manufacturing semantic objectives, and written into a retrieval index library.
+
+Layout:
+Use a wide 16:9 canvas. Use the whole canvas efficiently. Keep large labels short. Use diagrams and examples rather than long text blocks.
+
+Left area: data and CAD example
+- Show 2-3 simple STEP document icons labeled STEP.
+- Show one simple mechanical part sketch, such as a plate with four holes and a long slot.
+- Label this area: STEP模型库.
+
+Middle-left area: manufacturing semantic graph
+- Show a small graph with colored circular nodes.
+- Node labels: 面, 孔, 槽, 基, 接.
+- Edges connect the nodes.
+- Under it label: 制造语义图.
+- Include a dashed small local subgraph around 孔、基、接 and label: 局部子图.
+
+Middle area: token sequence and Transformer-like network
+- Convert the graph into token chips labeled 孔, 槽, 基, 接, 尺.
+- Feed them into a Transformer-style stack: several repeated horizontal blocks, with a small label Transformer.
+- Do not represent this as one big text box.
+
+Right-middle area: multi-branch fusion
+- Show four small branches feeding into one embedding vector:
+  CAD数值, 图token, 文本, 图像.
+- The branches merge into a rounded block labeled 统一嵌入向量.
+
+Bottom band: training objectives
+Use four compact visual mini-panels, not dense text:
+1. 跨模态对比: show CAD icon + image/text icon pulled together.
+2. hard negative margin: show similar outline but different semantic shapes being pushed apart.
+3. 弱监督: show rule labels pointing to semantic weights.
+4. token掩码重构: show token chips with ? reconstructed into complete token chips.
+
+Right area: index library
+- Show a database cylinder labeled 检索索引库.
+- Inside or near it show short labels: 向量索引, 语义图索引, 局部子图索引.
+
+Style:
+- Chinese patent-friendly but visually polished.
+- White background, thin dark gray lines, very light pastel fills only.
+- Avoid gradients, shadows, glossy effects, dense paragraphs, decorative icons, or photorealistic objects.
+- Use clean arrows and compact spacing.
+

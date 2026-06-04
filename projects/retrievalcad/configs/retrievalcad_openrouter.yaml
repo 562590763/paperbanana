@@ -1,0 +1,15 @@
+vlm:
+  provider: openrouter
+  model: openai/gpt-4o
+image:
+  provider: openrouter_imagen
+  model: google/gemini-3-pro-image-preview
+  quality: auto
+pipeline:
+  refinement_iterations: 2
+  output_resolution: 2k
+  venue: ieee
+output:
+  dir: projects/retrievalcad/outputs/figures/paperbanana
+  format: png
+  save_prompts: true

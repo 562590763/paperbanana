@@ -1,0 +1,15 @@
+﻿vlm:
+  provider: openrouter
+  model: google/gemini-2.5-flash
+image:
+  provider: openrouter_imagen
+  model: google/gemini-3-pro-image-preview
+  quality: auto
+pipeline:
+  refinement_iterations: 3
+  output_resolution: 2k
+  venue: ieee
+output:
+  dir: outputs/tracecad
+  format: png
+  save_prompts: true
